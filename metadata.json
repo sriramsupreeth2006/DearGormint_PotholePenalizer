@@ -1,0 +1,6 @@
+{
+  "name": "Dear Gormint",
+  "description": "Offline pothole telemetry tracker and satirical road tax reimbursement invoice generator for bike riders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

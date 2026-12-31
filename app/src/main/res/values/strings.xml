@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dear Gormint</string>
+    <string name="app_tagline">Road Tax Reimbursement Ledger</string>
+
+    <!-- Navigation -->
+    <string name="nav_track">Track</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_title">Location Required</string>
+    <string name="permission_location_rationale">Dear Gormint needs precise GPS access to pin pothole coordinates, compute ride distance, and filter speed breakers using speed drops. All data stays strictly on your phone.</string>
+    <string name="permission_notification_rationale">Allow notifications so Android keeps the ride tracker active while your screen is locked or pocketed.</string>
+    <string name="permission_grant_action">Grant Access</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="permission_dismiss">Not Now</string>
+
+    <!-- Home / Tracking -->
+    <string name="ride_start">Start Ride</string>
+    <string name="ride_stop">Stop Ride</string>
+    <string name="ride_live_badge">RECORDING TELEMETRY</string>
+    <string name="ride_idle_badge">READY TO AUDIT</string>
+    <string name="ride_bill_label">Running Claim</string>
+    <string name="ride_distance_label">Distance</string>
+    <string name="ride_duration_label">Elapsed</string>
+    <string name="ride_speed_label">Speed</string>
+    <string name="ride_gforce_label">Peak Accel</string>
+    <string name="gps_locked">GPS Locked</string>
+    <string name="gps_searching">Searching GPS…</string>
+    <string name="gps_off">GPS Idle</string>
+    <string name="severity_minor">Minor</string>
+    <string name="severity_major">Major</string>
+    <string name="severity_severe">Severe</string>
+    <string name="severity_speed_breaker">Speed Breaker</string>
+    <string name="speed_breakers_filtered_fmt">%1$d speed breakers filtered (₹0)</string>
+
+    <!-- Vivo T2 5G Tips -->
+    <string name="vivo_tip_title">Vivo T2 5G Battery Tip</string>
+    <string name="vivo_tip_body">On Funtouch OS, open App Info → Battery → select High background power consumption so the ride tracker isn\'t stopped when your screen turns off.</string>
+    <string name="vivo_tip_action">Open Battery Settings</string>
+    <string name="vivo_ois_title">64 MP OIS Camera Notice</string>
+    <string name="vivo_ois_body">The Vivo T2 5G camera includes optical image stabilization. For long rides on rough roads, use a vibration-dampening mount or keep the phone in your pocket.</string>
+    <string name="tip_got_it">Got it</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Ride Tracking</string>
+    <string name="notification_channel_desc">Shows live distance, pothole count, and reimbursement bill while tracking a ride.</string>
+    <string name="notification_title_active">Dear Gormint • Tracking Active</string>
+    <string name="notification_stop_action">Stop Ride</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Claim Summary</string>
+    <string name="summary_report_id">Claim ID</string>
+    <string name="summary_export_csv">Export CSV</string>
+    <string name="summary_share_pdf">Generate &amp; Share PDF</string>
+    <string name="summary_draft_email">Draft Email Claim</string>
+    <string name="summary_map_hint">Pinch to zoom • Tap pins for coords</string>
+    <string name="summary_no_gps_points">No GPS track recorded for this ride.</string>
+    <string name="summary_breakdown_title">Itemized Reimbursement</string>
+    <string name="summary_events_title">Recorded Hazards</string>
+    <string name="summary_grand_total">Grand Total</string>
+    <string name="summary_delete">Delete Ride</string>
+    <string name="summary_no_hazards">Smooth road! Zero billable potholes detected on this ride.</string>
+    <string name="summary_pdf_error">Could not generate PDF invoice.</string>
+    <string name="summary_no_email_app">No email app found to open draft.</string>
+    <string name="summary_share_sheet_title">Share Road Tax Reimbursement</string>
+    <string name="summary_map_legend_title">Legend</string>
+    <string name="summary_offline_map_note">OpenStreetMap tiles cache locally after first view.</string>
+
+    <!-- History -->
+    <string name="history_title">Ride Ledger</string>
+    <string name="history_empty_title">No Claims Filed Yet</string>
+    <string name="history_empty_subtitle">Start a ride from the Track tab. Every pothole is saved offline in your local Room database along with portable JSON &amp; CSV files.</string>
+    <string name="history_delete_confirm_title">Delete this ride?</string>
+    <string name="history_delete_confirm_body">This permanently removes the ride from the local database along with its JSON summary and raw CSV telemetry file.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="history_total_claimed">Lifetime Claimed</string>
+    <string name="history_total_rides_fmt">%1$d rides</string>
+    <string name="history_total_potholes_fmt">%1$d potholes</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Calibration</string>
+    <string name="settings_mount_presets">Mount Preset</string>
+    <string name="preset_handlebar">Handlebar</string>
+    <string name="preset_pocket">Pocket</string>
+    <string name="preset_custom">Custom</string>
+    <string name="settings_thresholds_title">Acceleration Thresholds (m/s²)</string>
+    <string name="settings_thresholds_subtitle">Linear acceleration magnitude (gravity already removed).</string>
+    <string name="settings_cooldown_title">Impact Cooldown</string>
+    <string name="settings_speed_breaker_title">Speed-Breaker Filter</string>
+    <string name="settings_speed_drop_pct">Speed drop ratio</string>
+    <string name="settings_speed_drop_abs">Absolute speed drop</string>
+    <string name="settings_lookback_window">Lookback window</string>
+    <string name="settings_email_title">Default Claim Recipients</string>
+    <string name="settings_recipient_label">To Email (optional)</string>
+    <string name="settings_cc_label">CC List (comma-separated, optional)</string>
+    <string name="settings_email_hint">Used only when you tap Draft Email Claim. Nothing is ever sent automatically.</string>
+    <string name="settings_save_email">Save Recipients</string>
+    <string name="settings_email_saved">Email defaults saved</string>
+    <string name="settings_reset_defaults">Reset Calibration Defaults</string>
+    <string name="settings_vivo_section">Vivo T2 5G Safety &amp; Reliability</string>
+    <string name="settings_feedback_title">Impact Alerts</string>
+    <string name="settings_feedback_subtitle">Alert feedback when a Major or Severe jolt is recorded.</string>
+    <string name="settings_haptic_label">Haptic Vibration</string>
+    <string name="settings_haptic_desc">Distinct buzz pattern for Major and Severe impacts.</string>
+    <string name="settings_audio_label">Audio Alert Tone</string>
+    <string name="settings_audio_desc">Short alert tone on Major/Severe hits while riding.</string>
+
+    <!-- Statistics -->
+    <string name="nav_stats">Stats</string>
+    <string name="stats_title">Statistics</string>
+    <string name="stats_subtitle">Cumulative civic audit telemetry across all local rides.</string>
+    <string name="stats_total_claimable">Total Claimable</string>
+    <string name="stats_breaker_saved">False Claims Avoided</string>
+    <string name="stats_severity_mix">Severity Breakdown</string>
+    <string name="stats_historical_title">Historical Ride Comparison</string>
+    <string name="stats_historical_subtitle">Claim amount (₹) and billable jolts across recent rides.</string>
+    <string name="stats_dense_routes_title">Most Pothole-Dense Routes</string>
+    <string name="stats_dense_routes_subtitle">Ranked by billable potholes per kilometer.</string>
+    <string name="stats_empty_title">Not Enough Data Yet</string>
+    <string name="stats_empty_subtitle">Complete at least one ride to unlock cumulative savings, route density rankings, and historical comparisons.</string>
+</resources>
